@@ -455,8 +455,8 @@ export function GhostTernaryApp() {
         </section>
 
         <footer className="terminal-footer">
-          <span><Sparkles aria-hidden="true" /> nothing leaves this browser</span>
-          <span>ordinary spaces + line breaks</span>
+          <span><Sparkles aria-hidden="true" /> Ghost Ternary · Made by Sumer Singh Gill</span>
+          <span>Invisible whitespace cipher experiment</span>
         </footer>
       </div>
     </main>
